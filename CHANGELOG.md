@@ -5,6 +5,46 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.1] - 2026-12-02
+
+**Metadata-only release — no code changes.** Refreshes package
+metadata for discovery and prepares the project for the Official
+MCP Registry (`registry.modelcontextprotocol.io`).
+
+### Added
+
+- `[project.urls]` block in `pyproject.toml` — `Homepage`,
+  `Repository`, `Documentation`, `Changelog`, `Issues`, `Paper`.
+  Previously `null` on PyPI JSON; now populated so `deps.dev`,
+  `libraries.io`, and the PyPI project page carry the links.
+- PyPI classifiers: `Framework :: Flask`, `Framework :: Django`,
+  `Framework :: Pydantic :: 2`, `Topic :: Text Processing :: Filters`.
+  The repo already ships Flask/Django middleware and Pydantic-based
+  models; the classifiers make those shippable surfaces discoverable
+  in PyPI's classifier search.
+- `server.json` at the repo root — declaration file for the Official
+  MCP Registry (`io.github.mthamil107/prompt-shield`). Declares the
+  `prompt-shield-mcp` stdio server as a PyPI package.
+- `<!-- mcp-name: io.github.mthamil107/prompt-shield -->` marker in
+  the README MCP section, used by the Registry's ownership check.
+- `plugins/haystack-integrations/prompt-shield.md` — integration
+  page drafted for the `deepset-ai/haystack-integrations` registry.
+
+### Changed
+
+- `plugins/awesome-lists/SUBMISSIONS.md` rewritten as an outcomes
+  ledger. Previous v0.4-era drafts (listing "23 detectors") were
+  removed; the six ledger entries now record outcomes rather than
+  intentions (3 closed without merge, 1 merged, 1 merged-then-dropped
+  with a re-add PR open, 1 awaiting triage).
+
+### Notes
+
+No runtime behavior changed. Users on v0.10.0 do not need to
+upgrade for correctness — this release exists to make the project
+discoverable through package-registry metadata and the Official
+MCP Registry.
+
 ## [0.10.0] - 2026-11-20
 
 **Streaming, async, and Responses-API coverage.** Closes the scan-coverage

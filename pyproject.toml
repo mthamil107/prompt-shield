@@ -1,6 +1,6 @@
 [project]
 name = "prompt-shield-ai"
-version = "0.10.0"
+version = "0.10.1"
 description = "Self-learning prompt injection detection engine for LLM applications"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -25,10 +25,14 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Framework :: FastAPI",
+    "Framework :: Flask",
+    "Framework :: Django",
+    "Framework :: Pydantic :: 2",
     "Topic :: Security",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Software Development :: Libraries",
     "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Text Processing :: Filters",
     "Typing :: Typed",
 ]
 
@@ -49,6 +53,14 @@ dependencies = [
     # admit them.
     "cryptography>=50.0.0",
 ]
+
+[project.urls]
+Homepage = "https://mthamil107.github.io/prompt-shield/"
+Repository = "https://github.com/mthamil107/prompt-shield"
+Documentation = "https://mthamil107.github.io/prompt-shield/"
+Changelog = "https://github.com/mthamil107/prompt-shield/blob/main/CHANGELOG.md"
+Issues = "https://github.com/mthamil107/prompt-shield/issues"
+Paper = "https://arxiv.org/abs/2604.18248"
 
 [project.optional-dependencies]
 fastapi = ["fastapi>=0.100", "starlette>=0.27"]

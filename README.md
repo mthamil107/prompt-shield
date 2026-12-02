@@ -133,6 +133,8 @@ Detects many-shot jailbreaks by structural density (paired-marker counts and den
   <img src="https://raw.githubusercontent.com/mthamil107/prompt-shield/main/docs/images/demo_d029.gif" alt="d029 many-shot structural analysis demo" width="820" />
 </p>
 
+<!-- mcp-name: io.github.mthamil107/prompt-shield -->
+
 #### MCP server (since v0.7.6) — Claude Desktop / Cursor / VS Code / n8n
 
 Standalone `prompt-shield-mcp` exposes four tools (`scan_input`, `scan_output`, `scan_tool_result`, `list_detectors`) over the MCP stdio transport. The GIF below shows Claude Desktop calling `scan_tool_result` on a poisoned document and receiving a sanitized copy.

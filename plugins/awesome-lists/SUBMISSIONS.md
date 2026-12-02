@@ -1,222 +1,57 @@
-# Awesome List Submissions for prompt-shield
-
-> Ready-to-submit PR content for top awesome lists. Fork each repo, make the edit, and open the PR with the provided title/description.
-
-## Submission Tracker
-
-- [ ] **corca-ai/awesome-llm-security** (1,547 stars) — Tools section
-- [ ] **ottosulin/awesome-ai-security** (836 stars) — LLM Guardrails section
-- [ ] **tldrsec/prompt-injection-defenses** (654 stars) — Guardrails / Firewalls section
-- [ ] **TalEliyahu/Awesome-AI-Security** (602 stars) — Tools section
-- [ ] **Joe-B-Security/awesome-prompt-injection** (427 stars) — Defense/mitigation section
-
----
-
-## 1. corca-ai/awesome-llm-security
-
-| Field | Value |
-|-------|-------|
-| **Repo** | https://github.com/corca-ai/awesome-llm-security |
-| **Stars** | 1,547 |
-| **Section** | Tools |
-| **Priority** | 1 (highest) |
-
-### Markdown line to add
-
-```markdown
-- [prompt-shield](https://github.com/mthamil107/prompt-shield) - Self-learning prompt injection detection engine with 23 detectors, PII redaction, ensemble scoring, and a self-hardening vector similarity vault.
-```
-
-### PR title
-
-```
-Add prompt-shield to Tools
-```
-
-### PR description
-
-```
-Adds [prompt-shield](https://github.com/mthamil107/prompt-shield) to the **Tools** section.
-
-prompt-shield is an open-source, self-learning prompt injection detection engine for Python. Key features:
-
-- 23 detection modules (regex patterns, heuristics, DeBERTa ML classifier)
-- Ensemble scoring with configurable thresholds
-- Self-hardening vector similarity vault that learns from new attacks
-- PII detection and redaction (16+ entity types)
-- FastAPI / Flask / Django middleware, LangChain & LlamaIndex integrations
-- CLI for scanning prompts and files
-
-GitHub: https://github.com/mthamil107/prompt-shield
-PyPI: https://pypi.org/project/prompt-shield/
-```
-
----
-
-## 2. ottosulin/awesome-ai-security
-
-| Field | Value |
-|-------|-------|
-| **Repo** | https://github.com/ottosulin/awesome-ai-security |
-| **Stars** | 836 |
-| **Section** | Defensive tools and frameworks > LLM Guardrails |
-| **Priority** | 2 |
-
-### Markdown line to add
-
-```markdown
-- [prompt-shield](https://github.com/mthamil107/prompt-shield) - Self-learning prompt injection detection engine with 23 pattern + ML detectors, PII redaction, 3-gate agent protection, and community threat intelligence sharing.
-```
-
-### PR title
-
-```
-Add prompt-shield to LLM Guardrails
-```
-
-### PR description
-
-```
-Adds [prompt-shield](https://github.com/mthamil107/prompt-shield) to the **Defensive tools and frameworks > LLM Guardrails** section.
-
-prompt-shield is an open-source prompt injection detection engine for Python with:
-
-- 23 pattern + ML detectors (regex, heuristics, DeBERTa classifier)
-- PII detection and redaction (16+ entity types)
-- 3-gate agent protection architecture
-- Community threat intelligence sharing via threat feed
-- Ensemble scoring with configurable thresholds
-- Self-hardening vector similarity vault
-- Middleware for FastAPI, Flask, Django; integrations with LangChain & LlamaIndex
-
-GitHub: https://github.com/mthamil107/prompt-shield
-```
-
----
-
-## 3. tldrsec/prompt-injection-defenses
-
-| Field | Value |
-|-------|-------|
-| **Repo** | https://github.com/tldrsec/prompt-injection-defenses |
-| **Stars** | 654 |
-| **Section** | Guardrails & Overseers / Firewalls & Filters (or Tools, whichever exists) |
-| **Priority** | 3 |
-
-### Markdown line to add
-
-```markdown
-- [prompt-shield](https://github.com/mthamil107/prompt-shield) - Open-source prompt injection firewall with 23 detectors (regex + DeBERTa ML), ensemble scoring, self-learning vault, canary tokens, PII redaction, and OWASP LLM Top 10 compliance mapping. Python library with FastAPI/Flask/Django middleware, LangChain/LlamaIndex integrations, and CLI.
-```
-
-### PR title
-
-```
-Add prompt-shield — open-source prompt injection firewall
-```
-
-### PR description
-
-```
-Adds [prompt-shield](https://github.com/mthamil107/prompt-shield) to the defenses list.
-
-prompt-shield is an open-source prompt injection firewall for Python applications. Highlights:
-
-- **23 detectors** — regex patterns, heuristic checks, DeBERTa ML classifier
-- **Ensemble scoring** — weighted combination of detector signals with configurable thresholds
-- **Self-learning vault** — vector similarity store that hardens itself against novel attacks
-- **Canary tokens** — planted tokens to detect prompt leakage
-- **PII redaction** — detects and redacts 16+ PII entity types
-- **OWASP LLM Top 10 mapping** — compliance coverage documentation
-- **Framework middleware** — FastAPI, Flask, Django
-- **LLM framework integrations** — LangChain, LlamaIndex
-- **CLI** — scan prompts and files from the command line
-
-GitHub: https://github.com/mthamil107/prompt-shield
-PyPI: https://pypi.org/project/prompt-shield/
-```
-
----
-
-## 4. TalEliyahu/Awesome-AI-Security
-
-| Field | Value |
-|-------|-------|
-| **Repo** | https://github.com/TalEliyahu/Awesome-AI-Security |
-| **Stars** | 602 |
-| **Section** | Tools |
-| **Priority** | 4 |
-
-### Markdown line to add
-
-```markdown
-[prompt-shield](https://github.com/mthamil107/prompt-shield) -- Self-learning prompt injection detection engine for LLM applications with 23 detectors, PII redaction, and community threat feed.
-```
-
-> **Note:** This list uses double-dash (`--`) separators, not single-dash.
-
-### PR title
-
-```
-Add prompt-shield to Tools
-```
-
-### PR description
-
-```
-Adds [prompt-shield](https://github.com/mthamil107/prompt-shield) to the **Tools** section.
-
-prompt-shield is an open-source, self-learning prompt injection detection engine for LLM applications. Features include 23 detection modules (regex + ML), PII redaction, ensemble scoring, a self-hardening vector vault, and a community threat feed.
-
-GitHub: https://github.com/mthamil107/prompt-shield
-```
-
----
-
-## 5. Joe-B-Security/awesome-prompt-injection
-
-| Field | Value |
-|-------|-------|
-| **Repo** | https://github.com/Joe-B-Security/awesome-prompt-injection |
-| **Stars** | 427 |
-| **Section** | Defense / Mitigation |
-| **Priority** | 5 |
-
-### Markdown line to add
-
-```markdown
-- [prompt-shield](https://github.com/mthamil107/prompt-shield) - Prompt injection detection engine with 23 detectors, ensemble scoring, self-learning vault, and PII redaction.
-```
-
-### PR title
-
-```
-Add prompt-shield to defense/mitigation tools
-```
-
-### PR description
-
-```
-Adds [prompt-shield](https://github.com/mthamil107/prompt-shield) to the defense/mitigation section.
-
-prompt-shield is an open-source prompt injection detection engine with:
-
-- 23 detectors (regex patterns, heuristics, DeBERTa ML classifier)
-- Ensemble scoring with configurable thresholds
-- Self-learning vector similarity vault
-- PII detection and redaction
-- FastAPI / Flask / Django middleware
-- LangChain & LlamaIndex integrations
-
-GitHub: https://github.com/mthamil107/prompt-shield
-```
-
----
-
-## Submission Workflow
-
-1. Fork the target repo
-2. Create a branch (e.g., `add-prompt-shield`)
-3. Add the markdown line to the correct section (alphabetically if the list is sorted)
-4. Open a PR with the title and description above
-5. Check off the item in the tracker at the top of this file
+# Awesome-list submissions — outcomes ledger
+
+Historical log of prompt-shield submissions to third-party catalogs
+and awesome-lists. **Not a to-do list.** Items here are closed one
+way or another; do not re-submit without a reason that is new since
+the last outcome.
+
+## Rule
+
+prompt-shield has a standing no-outreach rule — organic growth
+through PyPI presence, arXiv/Zenodo prior art, well-configured
+repo metadata, and MCP/framework-integration registries. Repeat
+submissions to a list that already ignored or rejected the first
+one are campaigning, not earned listing — don't do that.
+
+## Ledger
+
+| Target | Shape | Outcome | Date |
+|---|---|---|---|
+| **corca-ai/awesome-llm-security** | Tools section | PR #97 — **closed by maintainer**, then closed on our side 2026-09-24 after follow-up went unanswered. Target repo last pushed 2025-08; dormant. | 2026-03 → 2026-09 |
+| **tldrsec/prompt-injection-defenses** | Guardrails / Firewalls | PR #14 closed, PR #17 **closed on our side 2026-09-24**. Target last pushed 2025-02; dormant. | 2026-03 → 2026-09 |
+| **ottosulin/awesome-ai-security** | LLM Guardrails | PR #152 — **closed on our side 2026-09-24** after six months with no review. The list is otherwise active (merged #748 on 2026-11-29) — ours specifically sat unread. | 2026-03 → 2026-09 |
+| **Joe-B-Security/awesome-prompt-injection** | Defense / Mitigation | PR #40 — **merged**. Entry is live. | 2026-03 |
+| **TalEliyahu/Awesome-AI-Security** | Tools section | PR #31 merged 2026-03, entry **dropped** during the July 2026 section restructure. Re-add PR #173 opened 2026-10-21 against the restructured "Prompt-Injection Detection & Mitigation" section — 0 comments, idle. | 2026-03 → 2026-10 |
+| **punkpeye/awesome-mcp-servers** | MCP server listing | PR #14399 — open since 2026-09. Glama backlink + score (B) requirement met 2026-11-24 after the `glama-badge-check` bot ack'd the README badge. Waiting on maintainer triage of a ~5,000-PR backlog. | 2026-09 → open |
+
+## What worked instead — earned, index-driven channels
+
+- **LangChain docs** — merged PR to `langchain-ai/docs#4578` adding a row to the community-middleware table. Not a list; a documented integration.
+- **Dify Marketplace** — `langgenius/dify-plugins#2318` merged.
+- **n8n community nodes** — `n8n-nodes-prompt-shield` 0.2.0 on npm, picked up by the `n8n-community-node-package` keyword index.
+
+## In-flight (metadata-only, no submission campaign)
+
+- **PyPI `[project.urls]` + additional classifiers** — v0.10.1 metadata refresh. `deps.dev`, `libraries.io`, and `pypi.org` project links will pick these up on next release automatically.
+- **Official MCP Registry** (`registry.modelcontextprotocol.io`) — `server.json` at the repo root, `<!-- mcp-name: ... -->` marker in README. Submittable via `mcp-publisher` after the v0.10.1 PyPI release lands (ownership check reads the published README).
+- **Haystack Integrations** (`deepset-ai/haystack-integrations`) — integration page drafted at `plugins/haystack-integrations/prompt-shield.md`; submission requires an issue from their new-integration template followed by a PR once the `approved` label is applied.
+- **OWASP GenAI Solutions Landscape** — form at `genai.owasp.org/solution-submission-genaillm/`. Form fields not yet captured; fill honestly against the repo's existing OWASP LLM Top 10 mapping, don't overclaim.
+- **Docker MCP Catalog** — PR to `docker/mcp-registry` after the Official MCP Registry entry lands, so the listing can reference the registry's canonical name.
+
+## Pre-reject list — don't propose these
+
+Per the standing no-outreach rule:
+- Slack / Discord / forum posts
+- Subreddit posts
+- Hacker News / Lobsters launches
+- Twitter / Bluesky / Mastodon announcements
+- DMs to known AI-security influencers
+- Newsletter pitches (Detection Engineering Weekly, TLDR, AI Security)
+- Conference CFPs that aren't tied to the paper
+
+If a future opportunity looks like a genuine earned listing (i.e. a
+catalog of tools in our scope that is actively maintained and
+accepts outside submissions), append it to the ledger above with
+a target URL and the submission mechanism, and surface it for the
+maintainer to accept or reject. Do not resubmit an item that
+already has a closed outcome in the ledger.
